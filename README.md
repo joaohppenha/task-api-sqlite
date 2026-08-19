@@ -50,3 +50,7 @@ This is a RESTful API built with **FastAPI** to manage tasks, following the "Pyt
   "title": "Master SQLite with FastAPI",
   "done": false
 }
+
+## **📸 Swagger UI Screenshot**
+
+![Swagger UI Screenshot]./swagger-sqlite.png)
