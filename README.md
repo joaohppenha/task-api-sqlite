@@ -53,4 +53,4 @@ This is a RESTful API built with **FastAPI** to manage tasks, following the "Pyt
 
 ## **📸 Swagger UI Screenshot**
 
-![Swagger UI Screenshot]./swagger-sqlite.png)
+![Swagger UI Screenshot](./swagger-sqlite.png)
