@@ -40,6 +40,10 @@ This is a RESTful API built with **FastAPI** to manage tasks, following the "Pyt
 | **PUT** | /tasks/{id} | Update an existing task | 200 OK, 404 Not Found |
 | **DELETE** | /tasks/{id} | Delete a task | 204 No Content, 404 Not Found |
 
+## **📸 Swagger UI Screenshot**
+
+![Swagger UI Screenshot](./swagger.png)
+
 ## **`💻 Sample POST /tasks Request`**
 
 `POST /tasks HTTP/1.1`  
@@ -51,6 +55,3 @@ This is a RESTful API built with **FastAPI** to manage tasks, following the "Pyt
   "done": false
 }
 
-## **📸 Swagger UI Screenshot**
-
-./swagger.png
