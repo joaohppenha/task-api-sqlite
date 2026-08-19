@@ -1,0 +1,10 @@
+# Pastas do Python
+__pycache__/
+*.py[cod]
+
+# Banco de dados (para não subir o arquivo local)
+tasks.db
+
+# Ambiente virtual (caso você venha a criar)
+venv/
+.env
